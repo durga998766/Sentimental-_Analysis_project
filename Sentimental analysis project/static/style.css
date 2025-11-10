@@ -1,0 +1,121 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+
+h1 {
+    text-align: center;
+    color: #4CAF50; /* Green */
+}
+
+p {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+#topic-input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background-color: #252525;
+    color: #fff;
+}
+
+#search-button {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#search-button:hover {
+    background-color: #45a049;
+}
+
+#loading {
+    text-align: center;
+    margin-top: 20px;
+    font-style: italic;
+    color: #aaa;
+}
+
+#search-results {
+    margin-top: 20px;
+}
+
+/* Search results ke liye links */
+.result-item {
+    display: block;
+    padding: 12px;
+    background-color: #2a2a2a;
+    color: #4CAF50;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.result-item:hover {
+    background-color: #333;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Final results ka layout */
+#analysis-results {
+    margin-top: 25px;
+}
+
+.scores {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.scores div {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Scores ko color dena */
+#score-pos { color: #4CAF50; } /* Green */
+#score-neu { color: #FFC107; } /* Amber */
+#score-neg { color: #F44336; } /* Red */
+
+.chart-container {
+    width: 100%;
+    margin-top: 20px;
+}

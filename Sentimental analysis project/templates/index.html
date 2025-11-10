@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipedia Sentiment Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Wikipedia Sentiment Analyzer 📊</h1>
+        <p>Enter a topic to analyze its sentiment.</p>
+        
+        <div class="search-box">
+            <input type="text" id="topic-input" placeholder="e.g., 'Cyclone' or 'War'">
+            <button id="search-button">Search</button>
+        </div>
+        
+        <div id="loading" class="hidden">Searching...</div>
+
+        <div id="search-results"></div>
+
+        <div id="analysis-results" class="hidden">
+            <h2 id="result-title"></h2>
+            <div class="scores">
+                <div id="score-pos"></div>
+                <div id="score-neu"></div>
+                <div id="score-neg"></div>
+            </div>
+            <div class="chart-container">
+                <canvas id="sentimentChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
